@@ -14,3 +14,8 @@ peerDependencyRules:
   allowedVersions:
     vite: "*"
     vitest: "*"
+permissions:
+  "@sveltejs/vite-devtools-svelte":
+    skills: [vite-devtools-svelte-perf-audit, vite-devtools-svelte-perf-fix]
+  carbon-components-svelte:
+    build: true

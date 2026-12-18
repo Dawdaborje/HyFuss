@@ -13,6 +13,9 @@ export default defineConfig({
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
     options: { typeAware: true, typeCheck: true },
   },
+  server: {
+    port: 7577
+  },
   plugins: lazyPlugins(() => [
     svelteDevtools(),
     enhancedImages(),
